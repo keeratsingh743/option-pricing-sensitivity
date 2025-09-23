@@ -12,9 +12,8 @@ It demonstrates feature engineering, classification modelling, and evaluation on
 - Visualisations for exploratory analysis and performance comparison  
 
 ## Skills Demonstrated
-- Machine learning (classification, model evaluation)  
-- Data science (feature engineering, time-series processing)  
-- Financial data analysis  
+- Data science (feature engineering, time-series processing) 
+- Machine learning (classification, model evaluation)    
 - Python libraries: pandas, scikit-learn, matplotlib, seaborn  
 
 ## How to Run
