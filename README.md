@@ -1,4 +1,4 @@
-# Stock Price Prediction with Machine Learning
+# Stock Movement Prediction with Machine Learning
 
 ## Overview
 This project applies machine learning models to predict stock price movements using historical barclays data.  
@@ -23,7 +23,7 @@ It demonstrates feature engineering, classification modelling, and evaluation on
 3. Open the Jupyter notebook and run all cells.  
 
 ## Results
-- Model accuracies were no better than a guess, showing noise in the market  
+- Model accuracies were no better than a guess, showing noise in the market.  
 - Random Forest outperformed other models.  
 - Clear visualisation of model metrics and feature importance.
 
