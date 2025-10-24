@@ -7,7 +7,7 @@ This project applies machine learning models to predict stock price movements us
 - Data preprocessing and cleaning of financial time series  
 - Feature engineering with rolling statistics and technical indicators  
 - Model deployment (Logistic Regression, Random Forest, Gradient Boosting)  
-- Model evaluation using accuracy, precision, recall, F1-score, and ROC-AUC  
+- Model evaluation using accuracy, precision, recall, F1-score 
 - Visualisations for exploratory analysis and performance comparison  
 
 ## Skills Demonstrated
@@ -17,7 +17,7 @@ This project applies machine learning models to predict stock price movements us
 
 ## How to Run
 1. Clone this repository  
-2. Install required packages from `requirements.txt`  
+2. Install pandas, scikit-learn, matplotlib 
 3. Open the Jupyter notebook and run all cells  
 
 ## Results
