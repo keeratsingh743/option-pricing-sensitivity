@@ -1,29 +1,29 @@
 # Stock Movement Prediction with Machine Learning
 
 ## Overview
-This project applies machine learning models to predict stock price movements using historical barclays data.  
+This project applies machine learning models to predict stock price movements using historical Barclays data.  
 
 ## Key Features
 - Data preprocessing and cleaning of financial time series  
 - Feature engineering with rolling statistics and technical indicators  
-- Classification models (Logistic Regression, Random Forest, Gradient Boosting)  
+- Model deployment (Logistic Regression, Random Forest, Gradient Boosting)  
 - Model evaluation using accuracy, precision, recall, F1-score, and ROC-AUC  
 - Visualisations for exploratory analysis and performance comparison  
 
 ## Skills Demonstrated
 - Data science (feature engineering, time-series processing) 
 - Machine learning (classification, model evaluation)    
-- Python libraries: pandas, scikit-learn, matplotlib, seaborn  
+- Python libraries: pandas, scikit-learn, matplotlib 
 
 ## How to Run
-1. Clone this repository.  
-2. Install required packages from `requirements.txt`.  
-3. Open the Jupyter notebook and run all cells.  
+1. Clone this repository  
+2. Install required packages from `requirements.txt`  
+3. Open the Jupyter notebook and run all cells  
 
 ## Results
-- Model accuracies were no better than a guess, showing noise in the market.  
-- Random Forest outperformed other models.  
-- Clear visualisation of model metrics and feature importance.
+- Model accuracies were no better than a guess, showing noise in the market 
+- Random Forest outperformed other models
+- Clear visualisation of model metrics and feature importance
 
 ---
 
