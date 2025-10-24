@@ -2,7 +2,6 @@
 
 ## Overview
 This project applies machine learning models to predict stock price movements using historical barclays data.  
-It demonstrates feature engineering, classification modelling, and evaluation on real-world Barclays data.
 
 ## Key Features
 - Data preprocessing and cleaning of financial time series  
